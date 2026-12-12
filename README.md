@@ -5,7 +5,9 @@ A mod for OPERATOR, made for a private group of friends who play together.
 ## Download
 
 Always the newest version:
-https://github.com/TacticalSurgeon/BuppyComplete_OperatorMod/releases/latest
+https://github.com/TacticalSurgeon/BuppyComplete_OperatorMod/raw/main/BuppyComplete.7z
+
+What changed: CHANGES.md
 
 ## Install
 
